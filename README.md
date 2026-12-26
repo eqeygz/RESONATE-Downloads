@@ -2,7 +2,7 @@
 
 A co-op horror game in the Backrooms for 1 to 8 players. Windows, 64 bit.
 
-**To play:** download [RESONATE Launcher.exe](https://github.com/eqeygz/RESONATE-Downloads/raw/main/RESONATE%20Launcher.exe), put it in a folder of its own and start it. It fetches the game and keeps it up to date.
+**To play:** download [RESONATE Launcher.exe](https://github.com/eqeygz/RESONATE-Downloads/raw/main/RESONATE%20Launcher.exe), open it and press INSTALL. It suggests a folder, or you choose one. It fetches the game and keeps it up to date.
 
 The other files here are packed parts of the game for the launcher.
 
